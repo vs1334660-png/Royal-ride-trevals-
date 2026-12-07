@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10233f">
+<title>ROYAL RIDE TRAVELS</title>\n<link rel="manifest" href="./manifest.webmanifest">
+<style>
+:root{--navy:#10233f;--gold:#e6b85c;--cream:#f7f5ef;--ink:#172235;--muted:#687386}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial, sans-serif}
+header{background:linear-gradient(135deg,#0b1b32,#1b3a60);color:white;padding:26px 18px 30px;text-align:center}
+.logo{width:62px;height:62px;border:2px solid var(--gold);border-radius:18px;display:grid;place-items:center;margin:0 auto 12px;font-size:30px}
+h1{font-size:25px;letter-spacing:1.5px;margin:0;color:#fff}header p{color:#f4d99e;margin:8px 0 0;font-size:13px;letter-spacing:1px}
+.pill{display:inline-block;border:1px solid #d7b76e;border-radius:30px;padding:7px 13px;margin-top:15px;font-size:12px}
+main{max-width:760px;margin:auto;padding:18px}
+h2{font-size:19px;margin:8px 0 13px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.card{background:white;border:1px solid #e8e4da;border-radius:15px;padding:14px;box-shadow:0 3px 12px #1b2c4410}
+.caricon{font-size:27px}.card b{display:block;margin:7px 0 3px}.card small{color:var(--muted)}
+form,.panel{background:white;border:1px solid #e8e4da;border-radius:16px;padding:16px;margin-top:20px;box-shadow:0 3px 12px #1b2c4410}
+label{display:block;font-size:13px;font-weight:bold;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d8dce3;border-radius:10px;font-size:15px;background:#fff}
+textarea{min-height:70px;resize:vertical}
+button,.wa{border:0;border-radius:11px;padding:13px 15px;font-weight:bold;font-size:15px;cursor:pointer;text-decoration:none;display:block;text-align:center;width:100%;margin-top:13px}
+.primary{background:var(--navy);color:white}.whatsapp{background:#168b53;color:white}
+.secondary{background:#edf1f6;color:var(--navy)}
+.note{font-size:12px;color:var(--muted);line-height:1.5;margin-top:10px}
+.booking{border-top:1px solid #eee;padding:12px 0}.booking:first-child{border-top:0}
+.booking strong{display:block}.status{font-size:12px;color:#926a16}
+.admin{margin-top:20px}.hidden{display:none}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px}
+.row{display:flex;gap:9px}.row>*{flex:1}
+@media(max-width:420px){h1{font-size:21px}.cards{gap:8px}.card{padding:11px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🚘</div>
+  <h1>ROYAL RIDE TRAVELS</h1>
+  <p>YOUR JOURNEY, OUR RESPONSIBILITY</p>
+  <div class="pill">ALL INDIA • ALL CARS</div>
+</header>
+<main>
+  <h2>हमारी गाड़ियाँ</h2>
+  <section class="cards">
+    <div class="card"><div class="caricon">🚙</div><b>Innova / Crysta</b><small>Family और आरामदायक सफर</small></div>
+    <div class="card"><div class="caricon">🚘</div><b>Sedan</b><small>Dzire और अन्य सेडान</small></div>
+    <div class="card"><div class="caricon">🚗</div><b>SUV</b><small>लंबे सफर के लिए</small></div>
+    <div class="card"><div class="caricon">🚐</div><b>Tempo Traveller</b><small>Group और family trip</small></div>
+  </section>
+
+  <form id="bookingForm">
+    <h2>गाड़ी बुक करें</h2>
+    <label for="name">आपका नाम *</label><input id="name" required placeholder="अपना नाम लिखें">
+    <div class="row">
+      <div><label for="phone">मोबाइल नंबर *</label><input id="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का नंबर"></div>
+      <div><label for="car">गाड़ी चुनें *</label><select id="car" required><option value="">चुनें</option><option>Innova / Crysta</option><option>Sedan (Dzire आदि)</option><option>SUV</option><option>Tempo Traveller</option><option>कोई भी उपलब्ध गाड़ी</option></select></div>
+    </div>
+    <label for="from">कहाँ से जाना है? *</label><input id="from" required placeholder="शहर / पिकअप स्थान">
+    <label for="to">कहाँ जाना है? *</label><input id="to" required placeholder="ड्रॉप स्थान">
+    <div class="row">
+      <div><label for="date">यात्रा की तारीख *</label><input id="date" type="date" required></div>
+      <div><label for="people">कितने यात्री?</label><input id="people" type="number" min="1" max="50" placeholder="जैसे 4"></div>
+    </div>
+    <label for="details">अन्य जानकारी (वैकल्पिक)</label><textarea id="details" placeholder="जैसे one-way / round trip, समय आदि"></textarea>
+    <button class="primary" type="submit">बुकिंग WhatsApp पर भेजें</button>
+    <p class="note">किराया दूरी, तारीख और गाड़ी के अनुसार बताया जाएगा। बुकिंग तभी पक्की मानी जाएगी जब हमारी टीम पुष्टि करे।</p>
+  </form>
+
+  <section class="panel">
+    <h2>सीधे संपर्क करें</h2>
+    <p>बुकिंग और किराये की जानकारी के लिए WhatsApp करें।</p>
+    <a class="wa whatsapp" href="https://wa.me/919131164195" target="_blank" rel="noopener">WhatsApp: 9131164195</a>
+  </section>
+
+  <section class="panel admin">
+    <h2>मेरी बुकिंग लिस्ट</h2>
+    <p class="note">इस डेमो में बुकिंग इसी फोन/ब्राउज़र में सेव होती हैं। दूसरे फोन पर एक जैसी लिस्ट देखने के लिए ऐप को ऑनलाइन डेटाबेस से जोड़ना होगा।</p>
+    <button class="secondary" id="showBookings" type="button">बुकिंग लिस्ट दिखाएँ</button>
+    <div id="bookingList" class="hidden"></div>
+  </section>
+</main>
+<footer>ROYAL RIDE TRAVELS • ALL INDIA • ALL CARS</footer>
+<script>
+const form=document.getElementById('bookingForm');
+const list=document.getElementById('bookingList');
+const key='royalRideBookings';
+function getBookings(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}}
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  const data={
+    id:Date.now(),name:document.getElementById('name').value.trim(),
+    phone:document.getElementById('phone').value.trim(),car:document.getElementById('car').value,
+    from:document.getElementById('from').value.trim(),to:document.getElementById('to').value.trim(),
+    date:document.getElementById('date').value,people:document.getElementById('people').value,
+    details:document.getElementById('details').value.trim(),status:'नई बुकिंग'
+  };
+  const all=getBookings();all.unshift(data);localStorage.setItem(key,JSON.stringify(all));
+  const msg=`ROYAL RIDE TRAVELS - नई बुकिंग%0Aनाम: ${encodeURIComponent(data.name)}%0Aग्राहक नंबर: ${encodeURIComponent(data.phone)}%0Aगाड़ी: ${encodeURIComponent(data.car)}%0Aकहाँ से: ${encodeURIComponent(data.from)}%0Aकहाँ तक: ${encodeURIComponent(data.to)}%0Aतारीख: ${encodeURIComponent(data.date)}%0Aयात्री: ${encodeURIComponent(data.people||'नहीं बताया')}%0Aअन्य: ${encodeURIComponent(data.details||'नहीं')}`;
+  window.open('https://wa.me/919131164195?text='+msg,'_blank');
+  alert('बुकिंग इस फोन में सेव हो गई है। WhatsApp खुलने पर मैसेज भेज दें।');
+  form.reset();render();
+});
+function render(){
+  const all=getBookings();list.innerHTML='';
+  if(!all.length){list.innerHTML='<p class="note">अभी कोई बुकिंग सेव नहीं है।</p>';return}
+  all.forEach(b=>{
+    const div=document.createElement('div');div.className='booking';
+    const strong=document.createElement('strong');strong.textContent=b.name+' • '+b.car;
+    const info=document.createElement('div');info.textContent=b.from+' → '+b.to+' | '+b.date;
+    const phone=document.createElement('div');phone.textContent='ग्राहक: '+b.phone+' | '+b.status;
+    div.append(strong,info,phone);list.append(div);
+  });
+}
+document.getElementById('showBookings').addEventListener('click',()=>{list.classList.toggle('hidden');render()});
+</script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("./service-worker.js").catch(()=>{});}</script>\n</body></html>
